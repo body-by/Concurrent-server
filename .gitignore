@@ -1,0 +1,8 @@
+.vs/
+Debug/
+x64/
+*.log
+*.tlog
+*.obj
+*.exe
+*.ipch
